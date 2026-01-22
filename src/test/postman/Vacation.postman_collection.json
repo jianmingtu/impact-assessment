@@ -1,0 +1,818 @@
+{
+  "info": {
+    "_postman_id": "00f1f0e0-20e6-4e68-9e45-f8a6ae55ff65",
+    "name": "Vacation Collection",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "7643810",
+    "_collection_link": "https://go.postman.co/collection/7643810-00f1f0e0-20e6-4e68-9e45-f8a6ae55ff65?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Worker",
+      "item": [
+        {
+          "name": "Requests",
+          "item": [
+            {
+              "name": "Requests-Alice  Employer A",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMTExMTExMS0xMTExLTExMTEtMTExMS0xMTExMTExMTExMTEiLCJuYW1lIjoiQWxpY2UiLCJyb2xlcyI6WyJST0xFX1dPUktFUiJdLCJpYXQiOjE3MzcwNjAwMDAsImV4cCI6MTc5OTk5OTk5OX0.rEDtcMbGwTyj_B6kKq7OndyZlU0clPVXccFAnBHHpqQ",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "localhost:8080/api/v1/worker/requests",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8080",
+                  "path": [
+                    "api",
+                    "v1",
+                    "worker",
+                    "requests"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Requests-Bob  Employer B",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyMjIyMjIyMi0yMjIyLTIyMjItMjIyMi0yMjIyMjIyMjIyMjIiLCJuYW1lIjoiQm9iIiwicm9sZXMiOlsiUk9MRV9XT1JLRVIiXSwiaWF0IjoxNzM3MDYwMDAwLCJleHAiOjE3OTk5OTk5OTl9.FvwVKmpykkxjAJ0vSVIAd_aN-EjF_k6OHrhhZqKXtTQ",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "localhost:8080/api/v1/worker/requests",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8080",
+                  "path": [
+                    "api",
+                    "v1",
+                    "worker",
+                    "requests"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Requests-Carol Manager",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzMzMzMzMzMy0zMzMzLTMzMzMtMzMzMy0zMzMzMzMzMzMzMzMiLCJuYW1lIjoiQ2Fyb2wiLCJyb2xlcyI6WyJST0xFX01BTkFHRVIiXSwiaWF0IjoxNzM3MDYwMDAwLCJleHAiOjE3OTk5OTk5OTl9.Abk7OwmeopUQccBZqBJGP_MW9cof7d3KzJH4z1f0cMc",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "localhost:8080/api/v1/worker/requests",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8080",
+                  "path": [
+                    "api",
+                    "v1",
+                    "worker",
+                    "requests"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "RemainingDays",
+          "item": [
+            {
+              "name": "Requests-Alice  Employer A",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMTExMTExMS0xMTExLTExMTEtMTExMS0xMTExMTExMTExMTEiLCJuYW1lIjoiQWxpY2UiLCJyb2xlcyI6WyJST0xFX1dPUktFUiJdLCJpYXQiOjE3MzcwNjAwMDAsImV4cCI6MTc5OTk5OTk5OX0.rEDtcMbGwTyj_B6kKq7OndyZlU0clPVXccFAnBHHpqQ",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "localhost:8080/api/v1/worker/remaining-days",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8080",
+                  "path": [
+                    "api",
+                    "v1",
+                    "worker",
+                    "remaining-days"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Requests-Alice  Employer B",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyMjIyMjIyMi0yMjIyLTIyMjItMjIyMi0yMjIyMjIyMjIyMjIiLCJuYW1lIjoiQm9iIiwicm9sZXMiOlsiUk9MRV9XT1JLRVIiXSwiaWF0IjoxNzM3MDYwMDAwLCJleHAiOjE3OTk5OTk5OTl9.FvwVKmpykkxjAJ0vSVIAd_aN-EjF_k6OHrhhZqKXtTQ",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "localhost:8080/api/v1/worker/remaining-days",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8080",
+                  "path": [
+                    "api",
+                    "v1",
+                    "worker",
+                    "remaining-days"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "RequestByRequestId",
+          "item": [
+            {
+              "name": "Requests-Alice  Employer A",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMTExMTExMS0xMTExLTExMTEtMTExMS0xMTExMTExMTExMTEiLCJuYW1lIjoiQWxpY2UiLCJyb2xlcyI6WyJST0xFX1dPUktFUiJdLCJpYXQiOjE3MzcwNjAwMDAsImV4cCI6MTc5OTk5OTk5OX0.rEDtcMbGwTyj_B6kKq7OndyZlU0clPVXccFAnBHHpqQ",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "localhost:8080/api/v1/worker/requests/92ec5314-6fe3-49a9-98c2-823a14e4e539\t",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8080",
+                  "path": [
+                    "api",
+                    "v1",
+                    "worker",
+                    "requests",
+                    "92ec5314-6fe3-49a9-98c2-823a14e4e539\t"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Requests-Bob  Employer B",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyMjIyMjIyMi0yMjIyLTIyMjItMjIyMi0yMjIyMjIyMjIyMjIiLCJuYW1lIjoiQm9iIiwicm9sZXMiOlsiUk9MRV9XT1JLRVIiXSwiaWF0IjoxNzM3MDYwMDAwLCJleHAiOjE3OTk5OTk5OTl9.FvwVKmpykkxjAJ0vSVIAd_aN-EjF_k6OHrhhZqKXtTQ",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "localhost:8080/api/v1/worker/requests/cc9a9d2b-4fcd-429a-8773-a3ef4ed65c8e\t\t",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8080",
+                  "path": [
+                    "api",
+                    "v1",
+                    "worker",
+                    "requests",
+                    "cc9a9d2b-4fcd-429a-8773-a3ef4ed65c8e\t\t"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Requests-Carol Manager",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzMzMzMzMzMy0zMzMzLTMzMzMtMzMzMy0zMzMzMzMzMzMzMzMiLCJuYW1lIjoiQ2Fyb2wiLCJyb2xlcyI6WyJST0xFX01BTkFHRVIiXSwiaWF0IjoxNzM3MDYwMDAwLCJleHAiOjE3OTk5OTk5OTl9.Abk7OwmeopUQccBZqBJGP_MW9cof7d3KzJH4z1f0cMc",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "localhost:8080/api/v1/worker/requests",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8080",
+                  "path": [
+                    "api",
+                    "v1",
+                    "worker",
+                    "requests"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "CreateReuest",
+          "item": [
+            {
+              "name": "Requests-Alice  Employer A",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMTExMTExMS0xMTExLTExMTEtMTExMS0xMTExMTExMTExMTEiLCJuYW1lIjoiQWxpY2UiLCJyb2xlcyI6WyJST0xFX1dPUktFUiJdLCJpYXQiOjE3MzcwNjAwMDAsImV4cCI6MTc5OTk5OTk5OX0.rEDtcMbGwTyj_B6kKq7OndyZlU0clPVXccFAnBHHpqQ",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"vacationStartDate\": \"2026-07-01\",\r\n    \"vacationEndDate\": \"2026-07-10\",\r\n    \"comment\": \"Alice trip\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "localhost:8080/api/v1/worker/requests",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8080",
+                  "path": [
+                    "api",
+                    "v1",
+                    "worker",
+                    "requests"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Requests-Alice  Employer A - Expect 400 as requess cross two years",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMTExMTExMS0xMTExLTExMTEtMTExMS0xMTExMTExMTExMTEiLCJuYW1lIjoiQWxpY2UiLCJyb2xlcyI6WyJST0xFX1dPUktFUiJdLCJpYXQiOjE3MzcwNjAwMDAsImV4cCI6MTc5OTk5OTk5OX0.rEDtcMbGwTyj_B6kKq7OndyZlU0clPVXccFAnBHHpqQ",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"vacationStartDate\": \"2026-12-25\",\r\n    \"vacationEndDate\": \"2027-01-05\",\r\n    \"comment\": \"Alice trip\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "localhost:8080/api/v1/worker/requests",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8080",
+                  "path": [
+                    "api",
+                    "v1",
+                    "worker",
+                    "requests"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Requests-Bob  Employer B",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyMjIyMjIyMi0yMjIyLTIyMjItMjIyMi0yMjIyMjIyMjIyMjIiLCJuYW1lIjoiQm9iIiwicm9sZXMiOlsiUk9MRV9XT1JLRVIiXSwiaWF0IjoxNzM3MDYwMDAwLCJleHAiOjE3OTk5OTk5OTl9.FvwVKmpykkxjAJ0vSVIAd_aN-EjF_k6OHrhhZqKXtTQ",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"vacationStartDate\": \"2026-08-01\",\r\n    \"vacationEndDate\": \"2026-08-10\",\r\n    \"comment\": \"Bob trip\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "localhost:8080/api/v1/worker/requests",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8080",
+                  "path": [
+                    "api",
+                    "v1",
+                    "worker",
+                    "requests"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Requests-Bob  Employer B Same Request Vacation Time as Alice",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyMjIyMjIyMi0yMjIyLTIyMjItMjIyMi0yMjIyMjIyMjIyMjIiLCJuYW1lIjoiQm9iIiwicm9sZXMiOlsiUk9MRV9XT1JLRVIiXSwiaWF0IjoxNzM3MDYwMDAwLCJleHAiOjE3OTk5OTk5OTl9.FvwVKmpykkxjAJ0vSVIAd_aN-EjF_k6OHrhhZqKXtTQ",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"vacationStartDate\": \"2026-07-01\",\r\n    \"vacationEndDate\": \"2026-07-10\",\r\n    \"comment\": \"Bob trip\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "localhost:8080/api/v1/worker/requests",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8080",
+                  "path": [
+                    "api",
+                    "v1",
+                    "worker",
+                    "requests"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Admin",
+      "item": [
+        {
+          "name": "Requests",
+          "item": [
+            {
+              "name": "Requests-Carol Manager - status",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzMzMzMzMzMy0zMzMzLTMzMzMtMzMzMy0zMzMzMzMzMzMzMzMiLCJuYW1lIjoiQ2Fyb2wiLCJyb2xlcyI6WyJST0xFX01BTkFHRVIiXSwiaWF0IjoxNzM3MDYwMDAwLCJleHAiOjE3OTk5OTk5OTl9.Abk7OwmeopUQccBZqBJGP_MW9cof7d3KzJH4z1f0cMc",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "localhost:8080/api/v1/admin/requests",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8080",
+                  "path": [
+                    "api",
+                    "v1",
+                    "admin",
+                    "requests"
+                  ],
+                  "query": [
+                    {
+                      "key": "status",
+                      "value": "PENDING",
+                      "disabled": true
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Requests-Carol Manager - status (PENDING)",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzMzMzMzMzMy0zMzMzLTMzMzMtMzMzMy0zMzMzMzMzMzMzMzMiLCJuYW1lIjoiQ2Fyb2wiLCJyb2xlcyI6WyJST0xFX01BTkFHRVIiXSwiaWF0IjoxNzM3MDYwMDAwLCJleHAiOjE3OTk5OTk5OTl9.Abk7OwmeopUQccBZqBJGP_MW9cof7d3KzJH4z1f0cMc",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "localhost:8080/api/v1/admin/requests?status=PENDING",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8080",
+                  "path": [
+                    "api",
+                    "v1",
+                    "admin",
+                    "requests"
+                  ],
+                  "query": [
+                    {
+                      "key": "status",
+                      "value": "PENDING"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Requests-Carol Manager - status (APPROVED)",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzMzMzMzMzMy0zMzMzLTMzMzMtMzMzMy0zMzMzMzMzMzMzMzMiLCJuYW1lIjoiQ2Fyb2wiLCJyb2xlcyI6WyJST0xFX01BTkFHRVIiXSwiaWF0IjoxNzM3MDYwMDAwLCJleHAiOjE3OTk5OTk5OTl9.Abk7OwmeopUQccBZqBJGP_MW9cof7d3KzJH4z1f0cMc",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "localhost:8080/api/v1/admin/requests?status=PENDING",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8080",
+                  "path": [
+                    "api",
+                    "v1",
+                    "admin",
+                    "requests"
+                  ],
+                  "query": [
+                    {
+                      "key": "status",
+                      "value": "PENDING"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Requests-Carol Manager - status (REJECTED)",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzMzMzMzMzMy0zMzMzLTMzMzMtMzMzMy0zMzMzMzMzMzMzMzMiLCJuYW1lIjoiQ2Fyb2wiLCJyb2xlcyI6WyJST0xFX01BTkFHRVIiXSwiaWF0IjoxNzM3MDYwMDAwLCJleHAiOjE3OTk5OTk5OTl9.Abk7OwmeopUQccBZqBJGP_MW9cof7d3KzJH4z1f0cMc",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "localhost:8080/api/v1/admin/requests?status=REJECTED",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8080",
+                  "path": [
+                    "api",
+                    "v1",
+                    "admin",
+                    "requests"
+                  ],
+                  "query": [
+                    {
+                      "key": "status",
+                      "value": "REJECTED"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "Overview",
+          "item": [
+            {
+              "name": "Requests-Alice  Employer A",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzMzMzMzMzMy0zMzMzLTMzMzMtMzMzMy0zMzMzMzMzMzMzMzMiLCJuYW1lIjoiQ2Fyb2wiLCJyb2xlcyI6WyJST0xFX01BTkFHRVIiXSwiaWF0IjoxNzM3MDYwMDAwLCJleHAiOjE3OTk5OTk5OTl9.Abk7OwmeopUQccBZqBJGP_MW9cof7d3KzJH4z1f0cMc",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "localhost:8080/api/v1/admin/employees/11111111-1111-1111-1111-111111111111/overview",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8080",
+                  "path": [
+                    "api",
+                    "v1",
+                    "admin",
+                    "employees",
+                    "11111111-1111-1111-1111-111111111111",
+                    "overview"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Requests-Bob  Employer B",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzMzMzMzMzMy0zMzMzLTMzMzMtMzMzMy0zMzMzMzMzMzMzMzMiLCJuYW1lIjoiQ2Fyb2wiLCJyb2xlcyI6WyJST0xFX01BTkFHRVIiXSwiaWF0IjoxNzM3MDYwMDAwLCJleHAiOjE3OTk5OTk5OTl9.Abk7OwmeopUQccBZqBJGP_MW9cof7d3KzJH4z1f0cMc",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "localhost:8080/api/v1/admin/employees/22222222-2222-2222-2222-222222222222/overview",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8080",
+                  "path": [
+                    "api",
+                    "v1",
+                    "admin",
+                    "employees",
+                    "22222222-2222-2222-2222-222222222222",
+                    "overview"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "Overlaps",
+          "item": [
+            {
+              "name": "Overlaps",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzMzMzMzMzMy0zMzMzLTMzMzMtMzMzMy0zMzMzMzMzMzMzMzMiLCJuYW1lIjoiQ2Fyb2wiLCJyb2xlcyI6WyJST0xFX01BTkFHRVIiXSwiaWF0IjoxNzM3MDYwMDAwLCJleHAiOjE3OTk5OTk5OTl9.Abk7OwmeopUQccBZqBJGP_MW9cof7d3KzJH4z1f0cMc",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "localhost:8080/api/v1/admin/overlaps",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8080",
+                  "path": [
+                    "api",
+                    "v1",
+                    "admin",
+                    "overlaps"
+                  ],
+                  "query": [
+                    {
+                      "key": "year",
+                      "value": "2025",
+                      "disabled": true
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Overlaps Download",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzMzMzMzMzMy0zMzMzLTMzMzMtMzMzMy0zMzMzMzMzMzMzMzMiLCJuYW1lIjoiQ2Fyb2wiLCJyb2xlcyI6WyJST0xFX01BTkFHRVIiXSwiaWF0IjoxNzM3MDYwMDAwLCJleHAiOjE3OTk5OTk5OTl9.Abk7OwmeopUQccBZqBJGP_MW9cof7d3KzJH4z1f0cMc",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "localhost:8080/api/v1/admin/overlaps",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8080",
+                  "path": [
+                    "api",
+                    "v1",
+                    "admin",
+                    "overlaps"
+                  ],
+                  "query": [
+                    {
+                      "key": "year",
+                      "value": "2025",
+                      "disabled": true
+                    }
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "Decision",
+          "item": [
+            {
+              "name": "Decision",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzMzMzMzMzMy0zMzMzLTMzMzMtMzMzMy0zMzMzMzMzMzMzMzMiLCJuYW1lIjoiQ2Fyb2wiLCJyb2xlcyI6WyJST0xFX01BTkFHRVIiXSwiaWF0IjoxNzM3MDYwMDAwLCJleHAiOjE3OTk5OTk5OTl9.Abk7OwmeopUQccBZqBJGP_MW9cof7d3KzJH4z1f0cMc",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"action\": \"approve\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "localhost:8080/api/v1/admin/requests/4b17e4f8-c6e4-478e-9fe4-2d353fc6a8a1/decision",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8080",
+                  "path": [
+                    "api",
+                    "v1",
+                    "admin",
+                    "requests",
+                    "4b17e4f8-c6e4-478e-9fe4-2d353fc6a8a1",
+                    "decision"
+                  ],
+                  "query": [
+                    {
+                      "key": "year",
+                      "value": "2025",
+                      "disabled": true
+                    }
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "requestId",
+      "value": "",
+      "type": "default"
+    }
+  ]
+}
