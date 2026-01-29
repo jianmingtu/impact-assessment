@@ -169,7 +169,7 @@ public class AdminServiceImpl implements AdminService {
                 .map(entry -> new OverlapResponseDTO(
                         entry.getKey(),
                         entry.getValue().stream().map(r -> new OverlapResponseDTO.RequestSummary(
-                                r.getId(), r.getEmployee().getId(), r.getVacationStartDate(), r.getVacationEndDate()
+                                r.getId(), r.getEmployee().getId(), r.getEmployee().getName(), r.getVacationStartDate(), r.getVacationEndDate()
                         )).toList(),
                         entry.getValue().size()
                 ))

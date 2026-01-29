@@ -18,6 +18,7 @@ public record OverlapResponseDTO(
     public record RequestSummary(
             UUID requestId,
             UUID employeeId,
+            String employeeName,
             LocalDate vacationStartDate,
             LocalDate vacationEndDate
     ) {}
