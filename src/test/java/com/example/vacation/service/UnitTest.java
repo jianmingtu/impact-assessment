@@ -15,6 +15,7 @@ import com.example.vacation.model.Employee;
 import com.example.vacation.model.VacationRequest;
 import com.example.vacation.repository.EmployeeRepository;
 import com.example.vacation.repository.VacationRepository;
+import jakarta.validation.constraints.NotNull;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.mockito.InjectMocks;
@@ -36,6 +37,7 @@ import java.util.*;
 @ExtendWith(MockitoExtension.class)
 class UnitTest {
 
+    private static final String ROLE_WORKER = "ROLE_WORKER";
     @Mock private VacationRepository vacationRepository;
     @Mock private EmployeeRepository employeeRepository;
     @Mock private NotificationService notificationService;
@@ -62,7 +64,7 @@ class UnitTest {
                 .status(VacationStatus.APPROVED).build();
 
         when(employeeRepository.findById(empId)).thenReturn(Optional.of(emp));
-        when(vacationRepository.findByAuthorIdAndStatus(empId, VacationStatus.APPROVED))
+        when(vacationRepository.findByEmployeeIdAndStatus(empId, VacationStatus.APPROVED))
                 .thenReturn(List.of(req));
 
         RemainingDaysResponseDTO result = vacationServiceImpl.getRemainingDays(empId, 2026);
@@ -82,7 +84,7 @@ class UnitTest {
         // Arrange: Employee has a very small allowance of 5 days
         Employee emp = Employee.builder().id(empId).totalVacationDaysPerYear(5).build();
         when(employeeRepository.findById(empId)).thenReturn(Optional.of(emp));
-        when(vacationRepository.findByAuthorIdAndStatus(any(), any())).thenReturn(Collections.emptyList());
+        when(vacationRepository.findByEmployeeIdAndStatus(any(), any())).thenReturn(Collections.emptyList());
 
         // Worker requests 10 days
         CreateVacationRequestDTO dto = new CreateVacationRequestDTO();
@@ -104,13 +106,27 @@ class UnitTest {
     void testOverlapDetection() {
         // Arrange: Two different employees requesting May 2nd
         VacationRequest r1 = VacationRequest.builder()
-                .authorId(UUID.randomUUID())
+                .employee(Employee.builder()
+                                .id(UUID.randomUUID())
+                                .role(ROLE_WORKER)
+                                .name("Test Employee")
+                                .hiredAt(LocalDate.now())
+                                .totalVacationDaysPerYear(33)
+                                .build()
+                )
                 .vacationStartDate(LocalDate.of(2026, 5, 1))
                 .vacationEndDate(LocalDate.of(2026, 5, 2)) // Ends May 2
                 .status(VacationStatus.APPROVED).build();
 
         VacationRequest r2 = VacationRequest.builder()
-                .authorId(UUID.randomUUID())
+                .employee(Employee.builder()
+                        .id(UUID.randomUUID())
+                        .role(ROLE_WORKER)
+                        .name("Test Employee")
+                        .hiredAt(LocalDate.now())
+                        .totalVacationDaysPerYear(33)
+                        .build()
+                )
                 .vacationStartDate(LocalDate.of(2026, 5, 2)) // Starts May 2
                 .vacationEndDate(LocalDate.of(2026, 5, 3))
                 .status(VacationStatus.PENDING).build();
@@ -144,6 +160,14 @@ class UnitTest {
                 .vacationStartDate(LocalDate.of(2026, 6, 1))
                 .vacationEndDate(LocalDate.of(2026, 6, 1))
                 .status(VacationStatus.PENDING)
+                .comment("Need this day off")
+                .employee(Employee.builder()
+                        .id(UUID.randomUUID())
+                        .role(ROLE_WORKER)
+                        .name("Test Employee")
+                        .hiredAt(LocalDate.now())
+                        .totalVacationDaysPerYear(33)
+                        .build())
                 .build();
 
         // Total 3 staff members. (3 total - 2 minRequired = 1 max allowed absence)

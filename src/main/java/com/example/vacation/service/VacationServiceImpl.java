@@ -47,7 +47,7 @@ public class VacationServiceImpl implements VacationService {
                 .orElseThrow(() -> new ResourceNotFoundException("Employee not found: " + employeeId));
 
         // Aggregate total days from all approved requests for the target year
-        long approvedDays = vacationRepository.findByAuthorIdAndStatus(employeeId, VacationStatus.APPROVED)
+        long approvedDays = vacationRepository.findByEmployeeIdAndStatus(employeeId, VacationStatus.APPROVED)
                 .stream()
                 .filter(r -> r.getVacationStartDate().getYear() == year)
                 .mapToLong(r -> ChronoUnit.DAYS.between(r.getVacationStartDate(), r.getVacationEndDate()) + 1)
@@ -94,9 +94,12 @@ public class VacationServiceImpl implements VacationService {
             throw new BadRequestException("Request exceeds yearly allowance. Requested: " + requestedDays + ", Remaining: " + balance.getRemaining());
         }
 
+        Employee employee = employeeRepository.findById(workerId)
+                .orElseThrow(() -> new ResourceNotFoundException("Employee not found"));
+
         // Map DTO to Entity and persist
         VacationRequest request = VacationRequest.builder()
-                .authorId(workerId)
+                .employee(employee)
                 .vacationStartDate(dto.getVacationStartDate())
                 .vacationEndDate(dto.getVacationEndDate())
                 .comment(dto.getComment())
@@ -117,8 +120,8 @@ public class VacationServiceImpl implements VacationService {
         }
 
         List<VacationRequest> results = (status != null)
-                ? vacationRepository.findByAuthorIdAndStatus(employeeId, status)
-                : vacationRepository.findByAuthorId(employeeId);
+                ? vacationRepository.findByEmployeeIdAndStatus(employeeId, status)
+                : vacationRepository.findByEmployeeId(employeeId);
 
         return results.stream().map(this::mapToResponse).toList();
     }
@@ -132,7 +135,7 @@ public class VacationServiceImpl implements VacationService {
                 .orElseThrow(() -> new ResourceNotFoundException("Vacation request not found with ID: " + requestId));
 
         // Ownership validation: Prevent ID-guessing/traversal attacks
-        if (!request.getAuthorId().equals(employeeId)) {
+        if (!request.getEmployee().getId().equals(employeeId)) {
             throw new ForbiddenRequestException("Access Denied: You do not have permission to view this request.");
         }
 
@@ -145,7 +148,7 @@ public class VacationServiceImpl implements VacationService {
     public VacationResponseDTO mapToResponse(VacationRequest entity) {
         return VacationResponseDTO.builder()
                 .id(entity.getId())
-                .authorId(entity.getAuthorId())
+                .authorId(entity.getEmployee().getId())
                 .status(entity.getStatus())
                 .resolvedBy(entity.getResolvedBy())
                 .requestCreatedAt(entity.getRequestCreatedAt())

@@ -9,10 +9,13 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 
 import com.example.vacation.dto.VacationStatus;
 import com.example.vacation.dto.response.RemainingDaysResponseDTO;
+import com.example.vacation.model.Employee;
 import com.example.vacation.model.VacationRequest;
+import com.example.vacation.repository.EmployeeRepository;
 import com.example.vacation.repository.VacationRepository;
 import com.example.vacation.service.VacationServiceImpl;
 import jakarta.transaction.Transactional;
+import jakarta.validation.constraints.NotNull;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -36,8 +39,13 @@ import java.util.UUID;
 @Transactional // Ensures each test starts with a clean database state by rolling back changes
 class IntegrationTest {
 
+    private static final @NotNull String ROLE_WORKER = "ROLE_WORKER";
+
     @Autowired
     private MockMvc mockMvc;
+
+    @Autowired
+    private EmployeeRepository employeeRepository; // Used for real DB state setup
 
     @Autowired
     private VacationRepository vacationRepository; // Used for real DB state setup
@@ -111,7 +119,15 @@ class IntegrationTest {
     void testManagerCanAccessAdminEndpoints() throws Exception {
         // Data Setup: Create a request to ensure the repository isn't empty
         VacationRequest req = new VacationRequest();
-        req.setAuthorId(UUID.randomUUID());
+         Employee worker = Employee.builder()
+                .name("Test Worker")
+                .role("ROLE_WORKER")
+                .totalVacationDaysPerYear(30)
+                .build();
+
+        Employee savedWorker = employeeRepository.save(worker);
+
+        req.setEmployee(worker);
         req.setVacationStartDate(LocalDate.now());
         req.setVacationEndDate(LocalDate.now().plusDays(5));
         req.setRequestCreatedAt(OffsetDateTime.now().toInstant());

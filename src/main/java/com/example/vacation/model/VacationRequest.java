@@ -22,9 +22,10 @@ public class VacationRequest {
     @GeneratedValue(strategy = GenerationType.UUID)
     private UUID id;
 
-    @NotNull
-    @Column(name = "author_id", nullable = false)
-    private UUID authorId; // The worker requesting vacation
+    // CHANGED: Replace UUID authorId with Employee entity
+    @ManyToOne(fetch = FetchType.LAZY)
+    @JoinColumn(name = "author_id", nullable = false)
+    private Employee employee;
 
     @NotNull
     @Enumerated(EnumType.STRING)

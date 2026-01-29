@@ -61,7 +61,7 @@ public class AdminServiceImpl implements AdminService {
         Employee emp = employeeRepository.findById(employeeId)
                 .orElseThrow(() -> new ResourceNotFoundException("Employee not found"));
 
-        List<VacationRequest> allRequests = vacationRepository.findByAuthorId(employeeId);
+        List<VacationRequest> allRequests = vacationRepository.findByEmployeeId(employeeId);
         RemainingDaysResponseDTO balance = vacationService.getRemainingDays(employeeId, LocalDate.now().getYear());
 
         List<VacationRequest> pending = allRequests.stream()
@@ -170,7 +170,7 @@ public class AdminServiceImpl implements AdminService {
                 .map(entry -> new OverlapResponseDTO(
                         entry.getKey(),
                         entry.getValue().stream().map(r -> new OverlapResponseDTO.RequestSummary(
-                                r.getId(), r.getAuthorId(), r.getVacationStartDate(), r.getVacationEndDate()
+                                r.getId(), r.getEmployee().getId(), r.getVacationStartDate(), r.getVacationEndDate()
                         )).toList(),
                         entry.getValue().size()
                 ))
@@ -211,7 +211,7 @@ public class AdminServiceImpl implements AdminService {
     public VacationResponseDTO mapToResponse(VacationRequest entity) {
         return VacationResponseDTO.builder()
                 .id(entity.getId())
-                .authorId(entity.getAuthorId())
+                .authorId(entity.getEmployee().getId())
                 .status(entity.getStatus())
                 .resolvedBy(entity.getResolvedBy())
                 .requestCreatedAt(entity.getRequestCreatedAt())

@@ -5,6 +5,7 @@ import jakarta.validation.constraints.NotNull;
 import lombok.*;
 
 import java.time.LocalDate;
+import java.util.List;
 import java.util.UUID;
 
 @Entity
@@ -34,4 +35,8 @@ public class Employee {
 
     @Column(name = "hired_at")
     private LocalDate hiredAt;
+
+    // Establishing the One-to-Many relationship
+    @OneToMany(mappedBy = "employee", cascade = CascadeType.ALL, fetch = FetchType.LAZY)
+    private List<VacationRequest> vacationRequests;
 }

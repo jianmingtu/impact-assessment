@@ -213,7 +213,7 @@ Apply JWT authentication and authorization on all endpoints.
 ## Future Improvement
 1. CI/CD Tools (e.g., Jenkins, GitHub Actions)
 1. API Documentation (e.g., Swagger/OpenAPI)
-1. Manage Employee and Vacation data in one-to-many relationship
+1. Manage Employee and Vacation data in one-to-many relationship (Done via JPA)
 1. OpenAPI Specification and Auto-generated Class Stubs ( using openapi-generator-maven-plugin )
 1. Add Vunlnerability Scanning (e.g., Trivy in GitHub Actions)
 1. Add Code Coverage Tool (e.g., JaCoCo) 

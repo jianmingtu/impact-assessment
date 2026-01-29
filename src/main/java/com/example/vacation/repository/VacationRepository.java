@@ -17,13 +17,13 @@ public interface VacationRepository extends JpaRepository<VacationRequest, UUID>
     /**
      * Finds all requests submitted by a specific worker.
      */
-    List<VacationRequest> findByAuthorId(UUID authorId);
+    List<VacationRequest> findByEmployeeId(UUID authorId);
 
     /**
      * Finds requests by a specific worker filtered by their current status.
      * Used for GET /api/v1/worker/requests?status=...
      */
-    List<VacationRequest> findByAuthorIdAndStatus(UUID authorId, VacationStatus status);
+    List<VacationRequest> findByEmployeeIdAndStatus(UUID authorId, VacationStatus status);
 
     /**
      * Finds all requests in the system with a specific status.
@@ -37,8 +37,8 @@ public interface VacationRepository extends JpaRepository<VacationRequest, UUID>
      */
     List<VacationRequest> findAllByStatusIn(List<VacationStatus> statuses);
 
-    // You MUST add the @Query annotation here
-    @Query("SELECT v FROM VacationRequest v WHERE v.authorId = :authorId " +
+    // FIX: Change 'v.authorId' to 'v.employee.id' in the JPQL query
+    @Query("SELECT v FROM VacationRequest v WHERE v.employee.id = :authorId " +
             "AND v.status != 'REJECTED' " +
             "AND (:start <= v.vacationEndDate AND :end >= v.vacationStartDate)")
     List<VacationRequest> findOverlappingRequests(
