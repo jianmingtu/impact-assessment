@@ -175,7 +175,7 @@ class UnitTest {
         when(vacationRepository.findAllByStatus(VacationStatus.APPROVED)).thenReturn(Collections.emptyList());
         when(vacationRepository.findById(requestId)).thenReturn(Optional.of(pendingRequest));
         when(vacationRepository.save(any(VacationRequest.class))).thenAnswer(i -> i.getArguments()[0]);
-        doNothing().when(notificationService).sendStatusUpdate(any(), any(), any());
+        doNothing().when(notificationService).sendStatusUpdate(any(), any());
 
         DecisionRequestDTO decision = new DecisionRequestDTO("approve");
 

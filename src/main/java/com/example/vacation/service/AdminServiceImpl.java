@@ -95,9 +95,8 @@ public class AdminServiceImpl implements AdminService {
 
         // Notify the employee
         notificationService.sendStatusUpdate(
-                requestId,
-                decision.getAction(),
-                request.getComment()
+                request,
+                decision.getAction()
         );
 
         return finalizeDecision(request, managerId, VacationStatus.APPROVED);
@@ -212,6 +211,7 @@ public class AdminServiceImpl implements AdminService {
         return VacationResponseDTO.builder()
                 .id(entity.getId())
                 .authorId(entity.getEmployee().getId())
+                .authorName(entity.getEmployee().getName())
                 .status(entity.getStatus())
                 .resolvedBy(entity.getResolvedBy())
                 .requestCreatedAt(entity.getRequestCreatedAt())

@@ -20,6 +20,8 @@ public class VacationResponseDTO {
 
     private UUID authorId;
 
+    private String authorName;
+
     private VacationStatus status; // PENDING, APPROVED, REJECTED
 
     private UUID resolvedBy; // Manager ID (nullable)
@@ -33,4 +35,5 @@ public class VacationResponseDTO {
     private LocalDate vacationEndDate;
 
     private String comment;
+
 }

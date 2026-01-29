@@ -149,6 +149,7 @@ public class VacationServiceImpl implements VacationService {
         return VacationResponseDTO.builder()
                 .id(entity.getId())
                 .authorId(entity.getEmployee().getId())
+                .authorName(entity.getEmployee().getName())
                 .status(entity.getStatus())
                 .resolvedBy(entity.getResolvedBy())
                 .requestCreatedAt(entity.getRequestCreatedAt())
